@@ -1,6 +1,6 @@
 # React App setup
 
-#### Install React App 
+#### Install React app 
 ```
 npm i react
 ```
@@ -12,7 +12,7 @@ npm i react-bootstrap
 ```
 npm install cypress --save-dev
 ```
-#### Cypress 
+#### Open Cypress test framework and run tests
 ```
 npx cypress open
 ```
