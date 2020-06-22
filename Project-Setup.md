@@ -12,3 +12,7 @@ npm i react-bootstrap
 ```
 npm install cypress --save-dev
 ```
+#### Cypress 
+```
+npx cypress open
+```
