@@ -1,8 +1,8 @@
 ## Day 1
 
-### Project Set up
+### Project Setup
 
-Team Name: JAZE
+Team Name: **JAZE**
 
 ...
 
