@@ -4,6 +4,10 @@
 ```
 npm i react
 ```
+#### Install Bootstrap
+```
+npm i react-bootstrap
+```
 #### Install Cypress test framework
 ```
 npm install cypress --save-dev
