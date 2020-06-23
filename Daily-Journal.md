@@ -20,3 +20,5 @@ Steps we took on a planning stage:
 We decided to use GitHub's project board for workflow organization.  
 
 #### Desccussed and came up with a plan for **MVP** to be delivered Wednesday evening. 
+
+## Day 2
