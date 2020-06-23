@@ -16,7 +16,11 @@ npm install cypress --save-dev
 ```
 npx cypress open
 ```
-
+### Get Google Maps
 ```
 npm install --save google-maps-react
+```
+### Env variable setup 
+```
+npm install dotenv
 ```
