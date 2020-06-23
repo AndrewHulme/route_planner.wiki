@@ -16,3 +16,7 @@ npm install cypress --save-dev
 ```
 npx cypress open
 ```
+
+```
+npm install --save google-maps-react
+```
