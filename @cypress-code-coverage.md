@@ -51,3 +51,7 @@ Second, require the module when running react-scripts start command using -r or 
   }
 }
 ```
+## To add a code coverage badge to project
+```
+npm i -D check-code-coverage
+```
