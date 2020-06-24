@@ -27,6 +27,12 @@ module.exports = (on, config) => {
 ## Adding Istanbul
 ```
 npm install --save-dev nyc
+
+{
+  "scripts": {
+    "test": "nyc mocha"
+  }
+}
 ```
 
 ```
