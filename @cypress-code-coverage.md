@@ -32,3 +32,16 @@ npm install --save-dev nyc
 ```
 npm i istanbul-lib-coverage
 ```
+## Install this module as a dev dependency
+```
+$ npm i -D @cypress/instrument-cra
+```
++ @cypress/instrument-cra@1.0.0
+Second, require the module when running react-scripts start command using -r or its full alias --require option.
+```
+{
+  "scripts": {
+    "start": "react-scripts -r @cypress/instrument-cra start"
+  }
+}
+```
