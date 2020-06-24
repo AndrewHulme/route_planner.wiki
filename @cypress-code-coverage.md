@@ -24,3 +24,11 @@ module.exports = (on, config) => {
   return config
 }
 ```
+## Adding Istanbul
+```
+npm install --save-dev nyc
+```
+
+```
+npm i istanbul-lib-coverage
+```
