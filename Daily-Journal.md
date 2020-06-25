@@ -73,3 +73,26 @@ Split into two groups and carried on working to complete the MVP by the end of t
 - Get the route displayed properly, without the directions
 - Firebase integration (save api keys on backend) and deployment to surge
 - Implement feature to select a round trip
+
+## Day 4
+
+As a team we carried out research about implementing a Firebase backend.
+
+#### Goals for the day: 
+- Group 1 (Jed & Zsofi): Firebase integration and deployment to surge, implement round trip feature
+- Group 2 (Ed & Andrew): improve code coverage by writing more tests, get the route displayed properly without the directions covering too much space
+
+#### How it went: 
+- Group 1: 
+  * created account and initialised Firebase for our project. Firebase integration is currently on hold due to issue with cloud functions.
+  * deployed React app to Surge
+  * started implementing the round trip functionality using a different API
+- Group 2: 
+  * wrote more feature tests
+  * route is now displaying correctly with a small directions window - used Graphhopper API
+
+#### What we learnt:
+  * initialising Firebase for a project
+  * using the Graphhopper API
+  * deploying app to Surge
+  * navigating around code that was written by someone else
