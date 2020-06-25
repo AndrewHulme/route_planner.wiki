@@ -19,17 +19,44 @@ Steps we took on a planning stage:
 - Card Wall:
 We decided to use GitHub's project board for workflow organization.  
 
-#### Desccussed and came up with a plan for **MVP** to be delivered Wednesday evening. 
+#### Discussed and came up with a plan for **MVP** to be delivered Wednesday evening. 
+
+#### 1st 2-day sprint goals:
+
+- Have input form completed that able to pass input values via props. 
+- Have a map that displays users locations and routes selected/passed via the form.
 
 ## Day 2
 
 Split into two groups and started working towards completing MVP goals. 
 
-- Groupe one been tackling **Form element**
-- Groupe two been working on **Map** element and ability to display it in DOM 
+#### How it went:
+- Group one (Zsofi & Andrew) tackling **Form element**
+  * user can input a postcode or string, and by clicking Generate, the user input is converted to geographic coordinates
+  * used a geocoding API to achieve this
+- Group two (Ed & Jed) working on **Map** element and ability to display it in DOM 
+  * used geolocation to get the user's location on the map
+  * used Google Maps API to display the map
 
-Sprint goals:
+## Day 3
 
-- Have input form completed that able to pass input values via props. 
-- Have a map that displays users locations and routes selected/passed via the form.
+Split into two groups and carried on working to complete the MVP by the end of the day and thus achieve our 2-day sprint goals.
 
+#### Goals for the day: 
+- Group 1 (Jed & Andrew): upon filling out the form, the route should be displayed on the map
+- Group 2 (Ed & Zsofi): continuous integration, get access to code coverage, improve code coverage by writing more tests
+
+#### How it went: 
+- Group 1: used Leaflet & Leaflet routing machine to get the route displayed on the map
+- Group 2: 
+  * used Istanbul and Cypress plugins to display the code coverage when the tests are run
+  * connected the project to Travis. The build is currently failing.
+  * wrote more feature tests to improve code coverage
+
+#### 2nd 2-day sprint goals:
+
+- Write missing feature tests 
+- Implement a way to select mode of transport
+- Get the route displayed properly, without the directions
+- Firebase integration (save api keys on backend) and deployment to surge
+- Implement feature to select a round trip
