@@ -38,6 +38,13 @@ Split into two groups and started working towards completing MVP goals.
   * used geolocation to get the user's location on the map
   * used Google Maps API to display the map
 
+#### What we learnt:
+  * how to geocode
+  * about GeoJSON
+  * async await 
+  * geolocation API
+  * Google Maps' Maps Javascript API
+
 ## Day 3
 
 Split into two groups and carried on working to complete the MVP by the end of the day and thus achieve our 2-day sprint goals.
@@ -52,6 +59,12 @@ Split into two groups and carried on working to complete the MVP by the end of t
   * used Istanbul and Cypress plugins to display the code coverage when the tests are run
   * connected the project to Travis. The build is currently failing.
   * wrote more feature tests to improve code coverage
+
+#### What we learnt:
+  * Travis setup for Javascript apps
+  * code coverage setup for Cypress with Istanbul & Cypress plugins
+  * testing server responses
+  * how to use Leaflet & Leaflet routing machine
 
 #### 2nd 2-day sprint goals:
 
