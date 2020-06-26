@@ -96,3 +96,23 @@ As a team we carried out research about implementing a Firebase backend.
   * using the Graphhopper API
   * deploying app to Surge
   * navigating around code that was written by someone else
+
+## Day 5
+
+#### Goals for the day: 
+- Group 1 (Jed & Zsofi): Implement round trip functionality
+- Group 2 (Ed & Andrew): improve code coverage, feature to start start-end trip from user's location, add activity types to start-end trip
+
+#### Extra session:
+- Group 1 (Andrew & Jed): make the map component re-render each time it receives props, set up randomisation
+- Group 2 (Zsofi & Ed): feature to start roundtrip from user's location, add activity types to roundtrip, re-arrange forms as per mockups
+
+#### How it went: 
+  * added 'use my location' button and activity types dropdown to both forms
+  * implemented roundtrip 🎉
+  * added feature tests
+
+#### What we learnt:
+  * manipulate data response from Open Route Services API
+  * mockups
+  * stop panicking
