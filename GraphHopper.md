@@ -1,3 +1,6 @@
+#### Install from Terminal
+
+```npm install --save lrm-graphhopper```
 
 #### GraphHopper documentation
 
