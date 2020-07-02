@@ -116,3 +116,69 @@ As a team we carried out research about implementing a Firebase backend.
   * manipulate data response from Open Route Services API
   * mockups
   * stop panicking
+
+## Day 6 & extra Saturday
+
+#### Goals for the day: 
+* add toggle between 2 forms
+* save routes to db
+* display routes from db
+* show list of saved routes
+* delete saved map
+* fix edge cases on form
+* remove duplicated routes on map
+* styling
+* randomise functionality
+* add continuous integration
+
+#### How it went:
+* finally managed to display only one route at the time 🎉
+* saving to & reading from & delete from database works
+* added styling
+* Travis is failing now
+
+#### What we learnt:
+* how to work with database queries in Firestore
+* how to work with a lot of asynchronous Javascript in Leaflet
+* working with Travis & CI
+* conditional rendering in React
+
+## Day 7
+
+#### Goals for the day: 
+* style cards of saved routes
+* automatic refresh upon saving to database & deleting from database
+* manipulate route on front end
+* show saved routes only created by logged in user
+* add navbar
+* remove direction boxes except 1
+* input box refresh
+
+#### How it went:
+
+#### What we learnt:
+ 
+## Day 8
+
+#### Goals for the day: 
+* improve code coverage
+* show separate 'My Routes' view when user is logged in
+* show error messages
+* logged in only features
+* styling
+
+#### How it went:
+* managed to complete most of the goals, improving code coverage is a challenge
+
+#### What we learnt:
+* styling, cypress tests, e2e tests, conditional rendering
+
+## Day 9 
+
+#### Goals for the day:
+* write & practice presentation
+* plan the rest of the tasks
+* carry on styling
+
+## Day 10
+* demo day presentation 🎉
