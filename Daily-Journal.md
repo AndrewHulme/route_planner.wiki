@@ -6,7 +6,7 @@
 
 Team Name: **JAZE**
 
-### Discussed different ideas and projects to come up with the one we like as a team.
+Discussed different ideas and projects to come up with the one we like as a team.
 
 Steps we took on a planning stage:
 - We decided on what features our web app needs to have.  
