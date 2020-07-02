@@ -1,6 +1,6 @@
 ## Day 1
 
-## Health App Project
+## ThereAndBack App
 
 ### Project Setup
 
