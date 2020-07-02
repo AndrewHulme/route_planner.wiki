@@ -155,8 +155,13 @@ As a team we carried out research about implementing a Firebase backend.
 * input box refresh
 
 #### How it went:
+goals met
 
 #### What we learnt:
+* styling
+* props & state in React
+* working with Leaflet
+* Firestore queries
  
 ## Day 8
 
